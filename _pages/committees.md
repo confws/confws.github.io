@@ -26,6 +26,8 @@ redirect_from:
 **TBD**
 
 ## Program Committee
+_To be confirmed for 2027. The list below is the 2026 program committee._
+
 * Abdourahim Sylla (Université Grenoble Alpes, France)
 * Albert Haag (Product Management GmbH, Germany)
 * Alessio Trentin (University of Padova, Italy)

@@ -24,8 +24,15 @@ Casa de la Provincia is located in Plaza del Triunfo, a pedestrianized area in S
 
 ## Accommodation
 
-**TBD**
+The venue is in the historic centre, so there are many hotels within walking distance. These areas are convenient:
+
+- **Santa Cruz and Arenal:** the closest areas, next to the Cathedral.
+- **Centro and Alfalfa:** the shopping and restaurant area, north of the venue.
+- **Triana:** across the river, a longer walk.
+- **Santa Justa and Nervión:** handy for the railway station, with public transport to the centre.
+
+We recommend booking early.
 
 ## Social event
 
-**TBD**
+A social dinner is planned. The date and place will be announced here.

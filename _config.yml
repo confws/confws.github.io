@@ -184,7 +184,12 @@ footer:
   - label: LinkedIn
     icon: fab fa-fw fa-linkedin
     url: https://www.linkedin.com/groups/3718387/
-  # TODO: Legal Notice and Privacy links of the University of Seville
+  - label: Legal Notice
+    icon: fas fa-fw fa-balance-scale
+    url: https://www.us.es/aviso-legal
+  - label: Data Protection
+    icon: fas fa-fw fa-user-shield
+    url: https://osi.us.es/proteccion-de-datos
 include:
 - ".htaccess"
 # - _pages
