@@ -13,7 +13,7 @@ ConfWS 2027 is a stand-alone event. Registration will be handled by the local or
 
 ### Registration deadlines
 
-- **Early Registration:** until July 30, 2027 (AoE)
+- **Early Registration:** until July 15, 2027 (AoE)
 - **Standard Registration:** until September 6, 2027 (AoE)
 - **Onsite Registration:** TBD
 
