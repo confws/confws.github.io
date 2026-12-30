@@ -15,4 +15,4 @@ redirect_from:
 | Camera Ready            | TBD (AoE time) |
 | Workshop Program Online | TBD (AoE time) |
 | Standard Registration   | TBD (AoE time) |
-| Workshop                | Early September 2027, Seville (exact dates TBD) |
+| Workshop                | September 13-14, 2027, Seville |
