@@ -109,11 +109,11 @@ Researchers and practitioners are encouraged to share theoretical insights, prac
 **TBD**
 
 ## Paper Submission
-**TBD.** Submission categories, page limits and formatting guidelines for ConfWS 2027 will be announced soon. For reference, previous editions accepted:
+ConfWS 2027 accepts the following submission categories:
 
 - **Full papers** (10 to 30 pages, including references).
 - **Short papers** for position statements and problem instances (5 to 9 pages, including references).
-- **Already published articles**, submitted as a one-page abstract (600 words) together with the article; these are not included in the proceedings.
+- **Already published articles**, submitted as a one-page abstract (600 words) together with the article, in a single PDF; these are not included in the proceedings.
 
 Each submission will be subject to peer review by at least two members of the program committee.
 {: .text-justify}
