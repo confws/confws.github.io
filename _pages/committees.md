@@ -25,6 +25,21 @@ redirect_from:
 ## Award Chair
 **TBD**
 
+## Contact
+For any question about ConfWS 2027, please write to José Ángel Galindo: <span id="contact-address" data-d="se.su" data-u="odnilagaj">(enable JavaScript to see the address)</span>.
+
+<script>
+(function () {
+  var el = document.getElementById("contact-address");
+  var rev = function (t) { return t.split("").reverse().join(""); };
+  var address = rev(el.dataset.u) + String.fromCharCode(64) + rev(el.dataset.d);
+  var link = document.createElement("a");
+  link.href = "mail" + "to:" + address;
+  link.textContent = address;
+  el.replaceChildren(link);
+})();
+</script>
+
 ## Program Committee
 _To be confirmed for 2027. The list below is the 2026 program committee._
 
