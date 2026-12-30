@@ -14,7 +14,13 @@ The workshop will take place at the [Casa de la Provincia](https://www.casadelap
 
 ## How to arrive
 
-**TBD.** Seville is served by the [Seville Airport (SVQ)](https://www.aena.es/en/sevilla.html) and by the Santa Justa railway station, with high-speed (AVE) connections to Madrid and other Spanish cities.
+Casa de la Provincia is located in Plaza del Triunfo, a pedestrianized area in Seville's historic centre.
+
+- **By air:** [Seville Airport (SVQ)](https://www.aena.es/en/sevilla.html) is connected to the city centre by the [TUSSAM](https://www.tussam.es/) **EA** (Especial Aeropuerto) bus line, with stops at Santa Justa, San Bernardo, Prado de San Sebastián, and Paseo de Colón. From Prado de San Sebastián or Paseo de Colón, the venue is about a 10-minute walk (or a short ride on the **T1** tram from Prado de San Sebastián to *Archivo de Indias*). Taxis from the airport take about 20 minutes to the edge of the historic centre.
+- **By train:** Sevilla-Santa Justa railway station offers high-speed (AVE) connections to Madrid, Córdoba, Málaga, and other Spanish cities. From Santa Justa, you can take TUSSAM bus **21** or **EA** towards Prado de San Sebastián and walk about 10 minutes, take a taxi (about 10 minutes), or walk (about 25 minutes).
+- **Local public transport:**
+  - **Tram (MetroCentro, Line T1):** *Archivo de Indias* stop (about a 2-minute walk).
+  - **Metro (Line 1):** *Puerta de Jerez* station (about a 5-minute walk).
 
 ## Accommodation
 

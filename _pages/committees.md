@@ -7,8 +7,14 @@ redirect_from:
 - "/organizers/"
 ---
 
-## Workshop Chairs
-**TBD**
+## General Chair
+* José Ángel Galindo (University of Seville, Spain)
+
+## Academic Research Track Chair
+* Maider Azanza (University of the Basque Country (UPV/EHU), Spain)
+
+## Industrial Research Track Chair
+**TBA**
 
 ## Local Organization (University of Seville)
 **TBD**
