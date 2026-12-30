@@ -9,10 +9,10 @@ redirect_from:
 
 | Action                  | Date                |
 | ----------------------- | --------------------|
-| Paper Submission        | TBD (AoE time) |
-| Paper Notification      | TBD (AoE time) |
-| Early Registration      | TBD (AoE time) |
-| Camera Ready            | TBD (AoE time) |
-| Workshop Program Online | TBD (AoE time) |
-| Standard Registration   | TBD (AoE time) |
+| Paper Submission        | May 7, 2027 (AoE time) |
+| Paper Notification      | June 14, 2027 (AoE time) |
+| Early Registration      | June 15, 2027 (AoE time) |
+| Camera Ready            | July 9, 2027 (AoE time) |
+| Workshop Program Online | July 15, 2027 (AoE time) |
+| Standard Registration   | July 15, 2027 (AoE time) |
 | Workshop                | September 13-14, 2027, Seville |
