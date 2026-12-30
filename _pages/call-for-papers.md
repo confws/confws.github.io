@@ -118,7 +118,7 @@ Researchers and practitioners are encouraged to share theoretical insights, prac
 Each submission will be subject to peer review by at least two members of the program committee.
 {: .text-justify}
 
-**Website submission:** TBD (EasyChair link will be published here).
+**Website submission:** Papers should be submitted to [EasyChair](https://easychair.org/conferences/?conf=confws2027).
 
 **Formatting guidelines:** TBD (previous editions used the [CEUR-ART style](https://ceur-ws.org/), one-column template).
 
