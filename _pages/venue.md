@@ -6,7 +6,7 @@ sitemap: false
 classes: wide
 ---
 
-The workshop will take place at the [Casa de la Provincia](https://www.casadelaprovincia.es/), in the historic centre of Seville, Spain. It is hosted by the [University of Seville](https://www.us.es/).
+The workshop will take place at the [Casa de la Provincia](https://www.casadelaprovincia.es/), in the historic centre of Seville, Spain. The venue is provided by [INPRO - Diputación de Sevilla](https://inpro.dipusevilla.es/).
 
 **Building:** Casa de la Provincia (room TBD)
 
