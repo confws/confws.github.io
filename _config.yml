@@ -140,6 +140,9 @@ author:
   - name: 'DiversoLab'
     logo: assets/confws/diversolab_logo.png
     url: https://diverso-lab.github.io/
+  - name: 'INPRO - Diputación de Sevilla'
+    logo: assets/confws/inpro_logo.png
+    url: https://inpro.dipusevilla.es/
   # TODO: further ConfWS 2027 sponsors
 #  - name: 'HITeC'
 #    logo: assets/confws/hitec_logo2.png

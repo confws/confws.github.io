@@ -1,5 +1,5 @@
 ---
-title: '29th International Workshop on Configuration (ConfWS 2027)<br><span style="font-size: 60%;">Seville, Spain. Early September 2027</span>'
+title: '29th International Workshop on Configuration (ConfWS 2027)<br><span style="font-size: 60%;">Seville, Spain. September 13-14, 2027</span>'
 permalink: "/"
 excerpt: " "
 header:
@@ -25,8 +25,8 @@ redirect_from:
 </div>
 
 ---
-- Dates: early September 2027 (exact dates **TBD**)
-- Venue: [University of Seville](https://www.us.es/), Seville, Spain (building/room **TBD**)
+- Dates: September 13-14, 2027
+- Venue: [Casa de la Provincia](https://www.casadelaprovincia.es/), Plaza del Triunfo 1, Seville, Spain ([details](venue/))
 - Format: stand-alone, onsite
 
 # ConfWS aims
